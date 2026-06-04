@@ -2,7 +2,9 @@
 
 ## Overview
 This Power BI dashboard analyzes personal expenses and spending patterns.
+## Dashboard Preview
 
+![Dashboard](personal expense dashboard.png)
 ## Features
 - Expense Category Analysis
 - Payment Method Analysis
